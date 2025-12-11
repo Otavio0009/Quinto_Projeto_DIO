@@ -131,11 +131,7 @@ body {
     flex-shrink: 0;
 }
 
-/*
- * ----------------------------------------------------
- * ESTILOS DO VÍDEO PRINCIPAL
- * ----------------------------------------------------
- */
+/*ESTILOS DO VÍDEO PRINCIPAL*/
 
 .video-player img {
     width: 100%;
@@ -216,12 +212,12 @@ body {
 
 .like-button {
     border-radius: 0; 
-    padding-right: 12px; /* Espaço antes da linha */
+    padding-right: 12px;
 }
 
 .dislike-button {
     border-radius: 0;
-    padding-left: 12px; /* Espaço após a linha */
+    padding-left: 12px;
 }
 
 /* Descrição do Vídeo */
@@ -236,11 +232,7 @@ body {
     margin-bottom: 8px;
 }
 
-/*
- * ----------------------------------------------------
- * ESTILOS DA BARRA LATERAL (VÍDEOS SUGERIDOS)
- * ----------------------------------------------------
- */
+/*ESTILOS DA BARRA LATERAL (VÍDEOS SUGERIDOS)*/
 
 .suggested-videos-list {
     display: flex;
